@@ -8,33 +8,44 @@
 <!-- Font Family -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <!-- Styles -->
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/scripts.js" defer></script>
+  <!-- Icons -->
+    <script src="https://kit.fontawesome.com/91edc14904.js" crossorigin="anonymous"></script>
   </head>
   <body>
     <main class="calculator">
-      <div class="display"></div>
+      <button class="menu"><i class="fa-solid fa-bars"></i></button>
+      <div class="display">
+        0
+      </div>
       <div class="buttons">
-        <button>AC</button>
-        <button>+/-</button>
-        <button>%</button>
-        <button>÷</button>
-        <button>7</button>
-        <button>8</button>
-        <button>9</button>
-        <button>X</button>
-        <button>4</button>
-        <button>5</button>
-        <button>6</button>
-        <button>-</button>
-        <button>1</button>
-        <button>2</button>
-        <button>3</button>
-        <button>+</button>
-        <button>0</button>
-        <button>=</button>
+        <button class="lightgray">AC</button>
+        <button class="lightgray">+/-</button>
+        <button class="lightgray">%</button>
+        <button class="orange">÷</button>
+        <button class="dark">7</button>
+        <button class="dark">8</button>
+        <button class="dark">9</button>
+        <button class="orange">x</button>
+        <button class="dark">4</button>
+        <button class="dark">5</button>
+        <button class="dark">6</button>
+        <button class="orange">-</button>
+        <button class="dark">1</button>
+        <button class="dark">2</button>
+        <button class="dark">3</button>
+        <button class="orange">+</button>
+        <button class="dark"><i class="fa-solid fa-calculator"></i></button>
+        <button class="dark">0</button>
+        <button class="dark">,</button>
+        <button class="orange">=</button>
+      </div>
+      <div id="history" class="active">
+        <div>
+        </div>
       </div>
     </main>
   </body>
