@@ -50,7 +50,8 @@ body {
 .buttons button{
     border: none;
     color: var(--color-text);
-    border-radius: 55%;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
     font-weight: lighter;
     font-size: 1.5rem;
 }
@@ -77,5 +78,61 @@ button:hover{
 }
 .menu:active{
     opacity: 0.8;
+}
+#history{
+    display: none;
+    background-color: var(--buttons);
+    position: absolute;
+    max-height: 65%;
+    bottom: 0;
+    left: 0;
+    padding: 10px;
+    font-size: 1rem;
+    border-top: 2px solid #da7000;
+    width: 100%;
+    border-radius: 10px;
+    color: #000000;
+    color: var(--color-text);
+}
+#history.active{
+    display: flex;
+    flex-direction: column;
+}
+.history-list{
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--buttons-orange) var(--background-body);
+    flex: 1;
+    min-height: 0;
+
+}
+#history ul{
+    display: flex;
+    flex-direction: column-reverse;
+    width: 100%;
+    list-style: none;
+    text-align: justify;
+}
+#history li{
+    padding: 10px;
+    border-bottom: 1px solid rgba(211, 211, 211, 0.600);
+    margin: 5px;
+}
+.history-footer{
+    display: flex;
+    justify-content: flex-end;
+    flex-shrink: 0;
+    position: relative;
+    bottom: 0;
+    right: 0;
+    background-color: var(--buttons-ligth);
+    padding: 10px;
+}
+.clear{
+    font-size: 1rem;
+    font-weight: bolder;
+    border: none;
+    background-color: transparent;
+    color: red;
 }
 
