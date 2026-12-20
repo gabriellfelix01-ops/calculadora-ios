@@ -11,7 +11,7 @@
 
     grid-template-areas:
       "n7 n8 n9 ac divide"
-      "n4 n5 n6 signal multiply"
+      "n4 n5 n6 changeSign multiply"
       "n1 n2 n3 percent subtraction"
       "icon n0 decimal button-result addition";
   }
@@ -22,8 +22,8 @@
   .ac {
     grid-area: ac;
   }
-  .signal {
-    grid-area: signal;
+  .changeSign {
+    grid-area: changeSign;
   }
   .percent {
     grid-area: percent;
@@ -43,7 +43,7 @@
   .result {
     grid-area: result;
   }
-  .calculator-icon {
+  .icon {
     grid-area: icon;
   }
   .decimal {
