@@ -5,46 +5,54 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Calculadora IOS</title>
     <link rel="icon" href="assets/faviconCalculadora.png" type="image/png" />
-<!-- Font Family -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-<!-- Styles -->
+    <!-- Font Family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Styles -->
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsivo.css" />
     <script src="js/scripts.js" defer></script>
-  <!-- Icons -->
-    <script src="https://kit.fontawesome.com/91edc14904.js" crossorigin="anonymous"></script>
+    <!-- Icons -->
+    <script
+      src="https://kit.fontawesome.com/91edc14904.js"
+      crossorigin="anonymous"
+    ></script>
   </head>
   <body>
     <main class="calculator">
       <button class="menu"><i class="fa-solid fa-bars"></i></button>
-      <output class="display">
-        0
-      </output>
+      <output class="display"> 0 </output>
       <div class="buttons">
-        <button class="lightgray">AC</button>
-        <button class="lightgray">+/-</button>
-        <button class="lightgray">%</button>
-        <button class="orange">÷</button>
-        <button class="dark">7</button>
-        <button class="dark">8</button>
-        <button class="dark">9</button>
-        <button class="orange">x</button>
-        <button class="dark">4</button>
-        <button class="dark">5</button>
-        <button class="dark">6</button>
-        <button class="orange">-</button>
-        <button class="dark">1</button>
-        <button class="dark">2</button>
-        <button class="dark">3</button>
-        <button class="orange">+</button>
-        <button class="dark"><i class="fa-solid fa-calculator"></i></button>
-        <button class="dark">0</button>
-        <button class="dark">,</button>
-        <button class="orange">=</button>
+        <button class="lightgray ac">AC</button>
+        <button class="lightgray signal">+/-</button>
+        <button class="lightgray percent">%</button>
+        <button class="orange divide">÷</button>
+        <button class="dark n7">7</button>
+        <button class="dark n8">8</button>
+        <button class="dark n9">9</button>
+        <button class="orange multiply">x</button>
+        <button class="dark n4">4</button>
+        <button class="dark n5">5</button>
+        <button class="dark n6">6</button>
+        <button class="orange subtraction">-</button>
+        <button class="dark n1">1</button>
+        <button class="dark n2">2</button>
+        <button class="dark n3">3</button>
+        <button class="orange addition">+</button>
+        <button class="dark icon">
+          <i class="fa-solid fa-calculator"></i>
+        </button>
+        <button class="dark n0">0</button>
+        <button class="dark decimal">,</button>
+        <button class="orange result">=</button>
       </div>
       <section id="history" class="">
         <div class="history-list">
+          <ul></ul>
         </div>
         <div class="history-footer">
           <button class="clear">Limpar</button>
