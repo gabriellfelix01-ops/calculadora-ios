@@ -50,9 +50,6 @@ const percentage = () => {
 };
 const changeSign = () => {
     const value = display.textContent
-    if(/[+\-x÷]/.test(value)){
-        return
-    }
     const number = Number(value.replaceAll(",","."))
     const result = number * -1
     display.textContent = `${result}`.replaceAll(",",".")
