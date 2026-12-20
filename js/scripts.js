@@ -1,14 +1,24 @@
 // dom
 const buttons = document.querySelectorAll("button")
 const display = document.querySelector(".display")
-const buttonAc = document.querySelector(".AC")
 // 
 // evento principal
 buttons.forEach(button => {
     const value = button.getAttribute("value")
     button.addEventListener("click", () => {
-        exibirValor(value)
-        limparDisplay(value)
+        console.log(button.value)
+        if (value === "AC") {
+            limparDisplay()
+        } 
+        else if (value === "=") {
+            calcular()
+        } 
+        else if (value === "%") {
+            percentage()
+        }
+        else {
+            exibirValor(value)
+        }
     })
 })
 // 
@@ -20,9 +30,17 @@ const exibirValor = (value) => {
     }
     display.textContent += value
 }
-const limparDisplay = (value) => {
-    if(value === "AC"){
+const limparDisplay = () => {
         display.textContent = "0"
-    }
+}
+const calcular = () => {
+        const operation = display.textContent
+        const expression = operation.replaceAll(",",".")
+        .replaceAll("÷","/")
+        .replaceAll("x","*")
+        .replaceAll("%","*")
+        const result = eval(expression)
+        display.textContent = `${result}`
+        .replaceAll(".",",")
 }
 // 

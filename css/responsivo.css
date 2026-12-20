@@ -13,7 +13,7 @@
       "n7 n8 n9 ac divide"
       "n4 n5 n6 signal multiply"
       "n1 n2 n3 percent subtraction"
-      "icon n0 decimal result addition";
+      "icon n0 decimal button-result addition";
   }
   .buttons button {
     aspect-ratio: 27/9;
