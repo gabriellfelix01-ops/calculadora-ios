@@ -13,7 +13,11 @@ buttons.forEach((button) => {
       calcular();
     } else if (value === "%") {
       percentage();
-    } else {
+    }
+    else if (value === "+/-"){
+        changeSign()
+    } 
+    else {
       exibirValor(value);
     }
   });
@@ -36,7 +40,6 @@ const calcular = () => {
     .replaceAll(",", ".")
     .replaceAll("÷", "/")
     .replaceAll("x", "*")
-    .replaceAll("%", "*");
   const result = eval(expression);
   display.textContent = `${result}`.replaceAll(".", ",");
 };
@@ -45,4 +48,13 @@ const percentage = () => {
   const result = value / 100;
   display.textContent = `${result}`.replaceAll(".", ",");
 };
+const changeSign = () => {
+    const value = display.textContent
+    if(/[+\-x÷]/.test(value)){
+        return
+    }
+    const number = Number(value.replaceAll(",","."))
+    const result = number * -1
+    display.textContent = `${result}`.replaceAll(",",".")
+}
 //
