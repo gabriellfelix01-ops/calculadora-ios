@@ -45,7 +45,7 @@ document.addEventListener("keydown", (e) => {
 //
 // ativar e desativar menu
 buttonMenu.addEventListener("click", () => {
-  viewHistory.classList.add("active");
+  viewHistory.classList.toggle("active")
 });
 closeHistory.addEventListener("click", () => {
   viewHistory.classList.remove("active");
