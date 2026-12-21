@@ -1,6 +1,11 @@
 // dom
 const buttons = document.querySelectorAll(".buttons button");
 const display = document.querySelector(".display");
+const buttonMenu = document.querySelector(".menu")
+const viewHistory = document.querySelector("#history")
+const closeHistory = document.querySelector(".close-history")
+const clearHistory = document.querySelector(".clear")
+const historyList = document.querySelector(".ul-list")
 //
 // evento principal
 buttons.forEach((button) => {
@@ -44,6 +49,17 @@ document.addEventListener("keydown", (e) => {
     }
 })
 // 
+// ativar e desativar menu
+buttonMenu.addEventListener("click", () => {
+    viewHistory.classList.add("active")
+})
+closeHistory.addEventListener("click", () => {
+    viewHistory.classList.remove("active")
+})
+clearHistory.addEventListener("click", () => {
+    historyList.replaceChildren()
+})
+// 
 // funcionalidades
 const displayValue = (value) => {
   const valueDisplay = display.textContent;
@@ -67,6 +83,10 @@ const calculate = () => {
     .replaceAll("x", "*")
   const result = eval(expression);
   display.textContent = `${result}`.replaceAll(".", ",");
+    
+  const newElement = document.createElement("li")
+  newElement.textContent = `${operation} = ${result}`;
+  historyList.appendChild(newElement)
 };
 const percentage = () => {
   const value = Number(display.textContent.replaceAll(",", "."));
