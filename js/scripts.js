@@ -7,17 +7,17 @@ buttons.forEach((button) => {
   const value = button.getAttribute("value");
   button.addEventListener("click", () => {
     if (value === "AC") {
-      limparDisplay();
+      clearDisplay();
     } else if (value === "=") {
-      calcular();
+      calculate();
     } else if (value === "%") {
       percentage();
     }
     else if (value === "+/-"){
-        changeSign()
+      changeSign()
     } 
     else {
-      exibirValor(value);
+      displayValue(value);
     }
   });
 });
@@ -25,41 +25,41 @@ buttons.forEach((button) => {
 // suporte ao teclado
 document.addEventListener("keydown", (e) => {
     if("0123456789+*-,".includes(e.key)){
-        exibirValor(e.key)
+        displayValue(e.key)
     }
     else if(e.key === "/"){
-        exibirValor("÷")
+        displayValue("÷")
     }
     else if (e.key === "%"){
         percentage()
     }
     else if (e.key === "Enter"){
-        calcular()
+        calculate()
     }
     else if (e.key === "Backspace"){
         deleteNumber()
     }
     else if (e.key === "Escape"){
-        limparDisplay()
+        clearDisplay()
     }
 })
 // 
 // funcionalidades
-const exibirValor = (value) => {
+const displayValue = (value) => {
   const valueDisplay = display.textContent;
   if (valueDisplay === "0") {
     display.textContent = "";
   }
   display.textContent += value;
 };
-const limparDisplay = () => {
+const clearDisplay = () => {
   display.textContent = "0";
 };
 const deleteNumber = () => {
     const operation = display.textContent
     display.textContent = operation.slice(0, -1) || "0"
 }
-const calcular = () => {
+const calculate = () => {
   const operation = display.textContent;
   const expression = operation
     .replaceAll(",", ".")
