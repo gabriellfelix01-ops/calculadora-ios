@@ -40,7 +40,7 @@ A estilização da calculadora foi tranquila no início. Organizei os botões ut
 
 O desafio surgiu na responsividade, quando precisei alterar a posição dos botões sem perder a organização ao modificar a quantidade de linhas e colunas do Grid.
 
-Foi quando utilizei a IA para eu explicar o que estava acontecendo. Ela me apresentou e explicou um método de solução, no qual eu aprendi e fui adaptando ao meu código.
+Foi quando utilizei a IA para eu explicar o que estava acontecendo. Ela me apresentou e explicou um método de solução, o grid template areas, no qual eu consegui adaptar os botões nos lugares certos.
 
 # 4. JavaScript
 
